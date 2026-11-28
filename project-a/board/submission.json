@@ -1,0 +1,29 @@
+{
+  "savedAt": "2026-11-28T06:18:49.303Z",
+  "groups": [
+    {
+      "id": "79aebba6-e62d-4f12-960b-11064496762a",
+      "name": "Blockers",
+      "color": "#2563eb"
+    },
+    {
+      "id": "1c80552d-9355-4e2e-8160-a587e29c3ba3",
+      "name": "Standard Work",
+      "color": "#059669"
+    },
+    {
+      "id": "93007fd6-8229-4553-accf-87dbcc8822b9",
+      "name": "Minors",
+      "color": "#d97706"
+    }
+  ],
+  "tickets": [],
+  "analysis": {
+    "ambiguity1": "Following the Head of Advising statement \"The system needs to stop them from even asking\" is too vague to build. It does not specify what \"stop\" means: blocking students from registering for a course when they do not meet the prerequisites (and showing a notification explaining why), showing prerequisite status up front in the course catalog, or using a chatbot or FAQ section to answer these basic questions. These options require very different designs. The statement also has no measurable goal (e.g., reduce prerequisite-related emails by 80%), so there is no way to test whether the requirement has been met.",
+    "ambiguity2": "",
+    "conflictSolution": "",
+    "nfr1": "",
+    "nfr2": "",
+    "nfr3": ""
+  }
+}
