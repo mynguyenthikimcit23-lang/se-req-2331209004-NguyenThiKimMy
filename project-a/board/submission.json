@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T06:18:49.303Z",
+  "savedAt": "2026-11-28T06:28:40.031Z",
   "groups": [
     {
       "id": "79aebba6-e62d-4f12-960b-11064496762a",
@@ -20,7 +20,7 @@
   "tickets": [],
   "analysis": {
     "ambiguity1": "Following the Head of Advising statement \"The system needs to stop them from even asking\" is too vague to build. It does not specify what \"stop\" means: blocking students from registering for a course when they do not meet the prerequisites (and showing a notification explaining why), showing prerequisite status up front in the course catalog, or using a chatbot or FAQ section to answer these basic questions. These options require very different designs. The statement also has no measurable goal (e.g., reduce prerequisite-related emails by 80%), so there is no way to test whether the requirement has been met.",
-    "ambiguity2": "",
+    "ambiguity2": "Focus Group (Freshmen) have statement \"The course catalog is ugly. I just want to drag and drop classes into a calendar to see if they fit. I want the app to warn me if I am choosing a class that starts at 8:00 AM because I will definitely oversleep.\"\nthat is not clear and incomplete, \"Ugly\" not mention about how to improve (EX: give ideas to fix about layout, colors, search, filters , font size,....) SO developers will not know how to build or test it that is suitable for users. The warning rule is also unclear: \"8:00 AM\" time setting is either a fixed default for all users, or it can be customized by individual users to suit their own needs. Also, is the warning a pop-up, a color badge, or a block?",
     "conflictSolution": "",
     "nfr1": "",
     "nfr2": "",
