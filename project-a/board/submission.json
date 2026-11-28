@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T07:59:15.574Z",
+  "savedAt": "2026-11-28T08:00:17.485Z",
   "groups": [
     {
       "id": "79aebba6-e62d-4f12-960b-11064496762a",
@@ -42,6 +42,16 @@
       "id": "a6b59821-972e-40ee-9eec-5c3b71a3e005",
       "title": "US3: Early class warning",
       "description": "As a Student, I want to receive a warning when I add a class that starts at 8:00 AM or earlier, so that I can avoid a schedule I will struggle to attend.\n\nAcceptance Criteria:\n- [ ] Adding a class that starts at or before 8:00 AM shows a warning message.\n- [ ] The warning does not block me from adding the class.\n- [ ] Classes starting after 8:00 AM show no warning.\n- [ ] I can dismiss the warning.",
+      "groupId": "1c80552d-9355-4e2e-8160-a587e29c3ba3",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "445e20f1-b4d7-4c1a-ad87-735895d19744",
+      "title": "US004 year roadmap with seat availability",
+      "description": "As a Student, I want to plan my courses for the next 4 years while seeing live seat availability for the current term, so that I can plan long term without registering for full classes.\n\nAcceptance Criteria:\n- [ ] I can add courses to any of the next 8 semesters.\n- [ ] For the current registration term, a full class shows \"Full\" and cannot be marked as registered.\n- [ ] For future terms, courses show \"Availability not yet published\" and can still be added.\n- [ ] A full class can be kept in my ro",
       "groupId": "1c80552d-9355-4e2e-8160-a587e29c3ba3",
       "status": "todo",
       "type": "User Story",
