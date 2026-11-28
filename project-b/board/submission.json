@@ -1,0 +1,29 @@
+{
+  "savedAt": "2026-11-28T06:47:12.998Z",
+  "groups": [
+    {
+      "id": "79aebba6-e62d-4f12-960b-11064496762a",
+      "name": "Blockers",
+      "color": "#2563eb"
+    },
+    {
+      "id": "1c80552d-9355-4e2e-8160-a587e29c3ba3",
+      "name": "Standard Work",
+      "color": "#059669"
+    },
+    {
+      "id": "93007fd6-8229-4553-accf-87dbcc8822b9",
+      "name": "Minors",
+      "color": "#d97706"
+    }
+  ],
+  "tickets": [],
+  "analysis": {
+    "ambiguity1": "The Student Union President's statement \"Only people with a valid '.edu' email address can create an account\" is too vague to build. It does not define what \"valid\" means: any .edu address, or only this university's domain? It also does not say whether an address must be verified (for example, with a confirmation link) or whether a correctly formatted address is enough. It is unclear whether alumni, staff, or visiting students with other email domains are allowed, and what happens to an account when a student graduates and loses their email. Without these boundaries, developers cannot implement or test the sign-up rule.",
+    "ambiguity2": "",
+    "conflictSolution": "",
+    "nfr1": "",
+    "nfr2": "",
+    "nfr3": ""
+  }
+}
