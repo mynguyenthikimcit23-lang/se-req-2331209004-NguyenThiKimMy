@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T06:40:28.542Z",
+  "savedAt": "2026-11-28T07:24:49.374Z",
   "groups": [
     {
       "id": "79aebba6-e62d-4f12-960b-11064496762a",
@@ -17,13 +17,24 @@
       "color": "#d97706"
     }
   ],
-  "tickets": [],
+  "tickets": [
+    {
+      "id": "970df871-9d46-4de4-a30d-a55fedb67083",
+      "title": "Check prerequisities",
+      "description": "As a Student, I want to see whether I meet the prerequisites for a course before adding it, so that I do not take the wrong courses or have to email advising.\n\nAcceptance Criteria:\n- [ ] Each course shows \"Eligible\" or \"Not eligible\" based on my completed courses.\n- [ ] If I am not eligible, the system lists the missing prerequisites.\n- [ ] A course I am not eligible for cannot be added to my roadmap.\n- [ ] The result appears within 2 seconds of selecting the course.",
+      "groupId": "1c80552d-9355-4e2e-8160-a587e29c3ba3",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    }
+  ],
   "analysis": {
-    "ambiguity1": "Following the Head of Advising statement \"The system needs to stop them from even asking\" is too vague to build. It does not specify what \"stop\" means: blocking students from registering for a course when they do not meet the prerequisites (and showing a notification explaining why), showing prerequisite status up front in the course catalog, or using a chatbot or FAQ section to answer these basic questions. These options require very different designs. The statement also has no measurable goal (e.g., reduce prerequisite-related emails by 80%), so there is no way to test whether the requirement has been met.",
-    "ambiguity2": "Focus Group (Freshmen) have statement \"The course catalog is ugly. I just want to drag and drop classes into a calendar to see if they fit. I want the app to warn me if I am choosing a class that starts at 8:00 AM because I will definitely oversleep.\"\nthat is not clear and incomplete, \"Ugly\" not mention about how to improve (EX: give ideas to fix about layout, colors, search, filters , font size,....) SO developers will not know how to build or test it that is suitable for users. The warning rule is also unclear: \"8:00 AM\" time setting is either a fixed default for all users, or it can be customized by individual users to suit their own needs. Also, is the warning a pop-up, a color badge, or a block?",
-    "conflictSolution": "Conflict: Feedback from Registrar: full class must not be added to the student's roadmap, but the Head of Advising wants students to plan 4 years ahead, but when this time don't have information about seat availability.\nSolution: Separate \"planning\" from \"registration\". The roadmap accepts any course for future terms, labeled \"Availability not yet published\". Live seat checks apply only to terms where registration is open: a full class shows a \"Full\" badge and cannot be marked \"Registered\", but the student can keep it on the roadmap as a \"Backup/Waitlist\" item. When a future term's enrollment data is released, the system re-checks the roadmap and notifies the student of any full courses.",
-    "nfr1": "Security & Privacy: Students can only view their own schedule and roadmap (role-based access control). Every prerequisite override is logged (advisor ID, student ID, course, reason, timestamp) in a tamper-proof audit log.",
-    "nfr2": "Perfomance: Seat availability shown to students is synced from the live database and is no more than 60 seconds old. Roadmap pages load in under 3 seconds with 1,000 concurrent users.",
-    "nfr3": "Usability: A first-time student can build a one-semester schedule using drag-and-drop in under 5 minutes without training. The interface works on desktop and mobile browsers."
+    "ambiguity1": "The Cafeteria Manager's statement \"We need to reduce the queue\" is too vague to build. It has no correctly goal: the context says lines are about 20 minutes long, but there is no target (for example, under 5 minutes). It does not say which queue is meant (waiting to order, waiting for food, or waiting at pickup). The note also says students will \"order food on their phone while they are walking from class\", but it does not explain how to they collect the order: a pickup time slot, or a ready notification. Without  a pickup process, developers cannot design the feature or test whether it works.",
+    "ambiguity2": "The Student with Nut Allergy's request \"I need to filter the entire menu\" is too vague to build. It does not say whether the filter covers only peanuts or all common allergens (tree nuts, milk, eggs, gluten, and so on). It does not say where the allergen data comes from or who keeps it up to date. It also does not define how to treat items that may contain traces or share equipment with allergens, or items with no allergen data. \"I do not even want to see\" the cookie means the item should be hidden, not just greyed out, but this is not stated as a rule. Because a wrong result is a health risk, the lack of clear rules and a measurable accuracy target makes the requirement impossible to test.",
+    "conflictSolution": "Conflict: The Chef needs to mark an item as Sold Out \"instantly\" so students stop ordering it. The IT Infrastructure Team says the cafeteria basement has terrible Wi-Fi and the kitchen display must keep working offline for at least 10 minutes. While the kitchen is offline, a Sold Out change cannot reach students' phones, so students could still order the item, which is exactly the problem the Chef described with the vegan wrap.\n\nSolution: Accept that \"instant\" is only possible when online, and handle the offline gap explicitly. The kitchen display saves each Sold Out change locally with a timestamp and shows an \"Offline - students may not see this yet\" banner. When the connection returns, the change is sent first, before other synced data, and appears in the student app within 5 seconds. The server checks every order that arrives after sync, and if it contains an item that was marked Sold Out earlier, the order is flagged. The student is notified and can replace the item or cancel that item. To reduce the risk, the Chef can also set a \"Low stock\" status (for example, 3 portions left) that warns students while the item is still available. The Chef and IT review how many orders were flagged after the first month and adjust the rules.",
+    "nfr1": "NFR 1 - Performance (Real-time updates): A new order appears on the kitchen display within 3 seconds after the student confirms it. A Sold Out status appears in the student app within 5 seconds when the kitchen is online. The menu loads in under 3 seconds on a mobile connection.",
+    "nfr2": "NFR 2 - Reliability (Offline support): The kitchen display keeps working for at least 10 minutes without internet and without crashing. Orders and Sold Out changes are stored locally, and after the connection returns they sync within 30 seconds with no lost or duplicate orders.",
+    "nfr3": "NFR 3 - Safety & Accuracy: The allergen filter hides 100% of items that contain an allergen the student selected. Items with missing allergen data are labeled \"Allergen information unavailable\" and are never shown as safe."
   }
 }
