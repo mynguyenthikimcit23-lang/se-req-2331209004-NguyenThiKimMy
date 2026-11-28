@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T06:55:03.286Z",
+  "savedAt": "2026-11-28T06:56:34.223Z",
   "groups": [
     {
       "id": "79aebba6-e62d-4f12-960b-11064496762a",
@@ -22,8 +22,8 @@
     "ambiguity1": "The Student Union President's statement \"Only people with a valid '.edu' email address can create an account\" is too vague to build. It does not define what \"valid\" means: any .edu address, or only this university's domain? It also does not say whether an address must be verified (for example, with a confirmation link) or whether a correctly formatted address is enough. It is unclear whether alumni, staff, or visiting students with other email domains are allowed, and what happens to an account when a student graduates and loses their email. Without these boundaries, developers cannot implement or test the sign-up rule.",
     "ambiguity2": "Campus Police's request that: application\"force users to select a safe zone before they can chat\" is too vague to build. The same note says both \"suggest\" and \"force\", so it is unclear whether the zone is optional/mandatory. Also, It does not say which locations count as Safe Exchange Zones or who creates and maintains the list. It also does not cover items that cannot be carried to a lobby, such as furniture or mini-fridges. Finally, it is unclear why a zone must be chosen before chatting rather than before confirming a meetup, and there is no measurable goal (for example, 100% of physical exchanges use a listed zone), so the requirement cannot be tested.",
     "conflictSolution": "Conflict: The University Legal Team says the app cannot process any payments because the university is not a bank, so students pay each other by Venmo or cash. The Student Union President wants a 2% transaction fee to fund club activities. The app cannot collect a fee on a sale without handling the money.\n\nSolution: Replace the mandatory fee with a voluntary \"Support Student Clubs\" contribution. When a seller marks an item as sold, the app suggests a contribution of 2% of the price, which the seller may pay directly to the Student Union by Venmo or cash. The app never receives, holds, or transfers money; it only shows the suggested amount and lets the seller confirm \"contribution made\". The Student Union and Legal Team then review the first semester's data. If they want a mandatory fee later, it must be collected by the Student Union as a separate legal entity, with Legal's written approval, and not by the university or the app.",
-    "nfr1": "",
-    "nfr2": "",
-    "nfr3": ""
+    "nfr1": "NFR 1 - Security & Access Control: Only users with a verified .edu email can create an account, using a confirmation link that expires after 24 hours. Passwords are stored hashed, and all data is sent over HTTPS.",
+    "nfr2": "NFR 2 - Safety & Legal Compliance: The app never processes, holds, or stores payment information. 100% of chats about physical items require a Safe Exchange Zone to be selected first.",
+    "nfr3": "NFR 3 - Usability: A seller can create a textbook listing by barcode scan in under 2 minutes, and the barcode scan fills in the ISBN and title in under 5 seconds. The interface works on mobile browsers."
   }
 }
