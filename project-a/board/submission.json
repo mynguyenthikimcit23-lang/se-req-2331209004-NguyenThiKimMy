@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T07:24:49.374Z",
+  "savedAt": "2026-11-28T07:58:09.382Z",
   "groups": [
     {
       "id": "79aebba6-e62d-4f12-960b-11064496762a",
@@ -22,6 +22,16 @@
       "id": "970df871-9d46-4de4-a30d-a55fedb67083",
       "title": "Check prerequisities",
       "description": "As a Student, I want to see whether I meet the prerequisites for a course before adding it, so that I do not take the wrong courses or have to email advising.\n\nAcceptance Criteria:\n- [ ] Each course shows \"Eligible\" or \"Not eligible\" based on my completed courses.\n- [ ] If I am not eligible, the system lists the missing prerequisites.\n- [ ] A course I am not eligible for cannot be added to my roadmap.\n- [ ] The result appears within 2 seconds of selecting the course.",
+      "groupId": "1c80552d-9355-4e2e-8160-a587e29c3ba3",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "27a092ba-82b6-4576-a9ab-5a04ebd44b44",
+      "title": "US2: Drag-and-drop weekly calendar",
+      "description": "As a Student, I want to drag and drop courses into a weekly calendar, so that I can see whether they fit together without a time conflict.\n\nAcceptance Criteria:\n- [ ] I can drag a course from the catalog onto the calendar.\n- [ ] The course appears in the correct day and time slot.\n- [ ] If two courses overlap, both are highlighted and a conflict message is shown.\n- [ ] I can remove a course from the calendar by dragging it out or clicking Remove.",
       "groupId": "1c80552d-9355-4e2e-8160-a587e29c3ba3",
       "status": "todo",
       "type": "User Story",
