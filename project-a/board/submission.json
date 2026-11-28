@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T07:58:09.382Z",
+  "savedAt": "2026-11-28T07:59:15.574Z",
   "groups": [
     {
       "id": "79aebba6-e62d-4f12-960b-11064496762a",
@@ -32,6 +32,16 @@
       "id": "27a092ba-82b6-4576-a9ab-5a04ebd44b44",
       "title": "US2: Drag-and-drop weekly calendar",
       "description": "As a Student, I want to drag and drop courses into a weekly calendar, so that I can see whether they fit together without a time conflict.\n\nAcceptance Criteria:\n- [ ] I can drag a course from the catalog onto the calendar.\n- [ ] The course appears in the correct day and time slot.\n- [ ] If two courses overlap, both are highlighted and a conflict message is shown.\n- [ ] I can remove a course from the calendar by dragging it out or clicking Remove.",
+      "groupId": "1c80552d-9355-4e2e-8160-a587e29c3ba3",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "a6b59821-972e-40ee-9eec-5c3b71a3e005",
+      "title": "US3: Early class warning",
+      "description": "As a Student, I want to receive a warning when I add a class that starts at 8:00 AM or earlier, so that I can avoid a schedule I will struggle to attend.\n\nAcceptance Criteria:\n- [ ] Adding a class that starts at or before 8:00 AM shows a warning message.\n- [ ] The warning does not block me from adding the class.\n- [ ] Classes starting after 8:00 AM show no warning.\n- [ ] I can dismiss the warning.",
       "groupId": "1c80552d-9355-4e2e-8160-a587e29c3ba3",
       "status": "todo",
       "type": "User Story",
