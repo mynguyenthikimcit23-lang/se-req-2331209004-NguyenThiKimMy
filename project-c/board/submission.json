@@ -1,0 +1,29 @@
+{
+  "savedAt": "2026-11-28T07:03:15.039Z",
+  "groups": [
+    {
+      "id": "79aebba6-e62d-4f12-960b-11064496762a",
+      "name": "Blockers",
+      "color": "#2563eb"
+    },
+    {
+      "id": "1c80552d-9355-4e2e-8160-a587e29c3ba3",
+      "name": "Standard Work",
+      "color": "#059669"
+    },
+    {
+      "id": "93007fd6-8229-4553-accf-87dbcc8822b9",
+      "name": "Minors",
+      "color": "#d97706"
+    }
+  ],
+  "tickets": [],
+  "analysis": {
+    "ambiguity1": "The Cafeteria Manager's statement \"We need to reduce the queue\" is too vague to build. It has no correctly goal: the context says lines are about 20 minutes long, but there is no target (for example, under 5 minutes). It does not say which queue is meant (waiting to order, waiting for food, or waiting at pickup). The note also says students will \"order food on their phone while they are walking from class\", but it does not explain how to they collect the order: a pickup time slot, or a ready notification. Without  a pickup process, developers cannot design the feature or test whether it works.",
+    "ambiguity2": "",
+    "conflictSolution": "",
+    "nfr1": "",
+    "nfr2": "",
+    "nfr3": ""
+  }
+}
