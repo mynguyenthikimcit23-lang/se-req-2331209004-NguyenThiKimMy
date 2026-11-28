@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T07:05:24.934Z",
+  "savedAt": "2026-11-28T07:07:12.318Z",
   "groups": [
     {
       "id": "79aebba6-e62d-4f12-960b-11064496762a",
@@ -21,7 +21,7 @@
   "analysis": {
     "ambiguity1": "The Cafeteria Manager's statement \"We need to reduce the queue\" is too vague to build. It has no correctly goal: the context says lines are about 20 minutes long, but there is no target (for example, under 5 minutes). It does not say which queue is meant (waiting to order, waiting for food, or waiting at pickup). The note also says students will \"order food on their phone while they are walking from class\", but it does not explain how to they collect the order: a pickup time slot, or a ready notification. Without  a pickup process, developers cannot design the feature or test whether it works.",
     "ambiguity2": "The Student with Nut Allergy's request \"I need to filter the entire menu\" is too vague to build. It does not say whether the filter covers only peanuts or all common allergens (tree nuts, milk, eggs, gluten, and so on). It does not say where the allergen data comes from or who keeps it up to date. It also does not define how to treat items that may contain traces or share equipment with allergens, or items with no allergen data. \"I do not even want to see\" the cookie means the item should be hidden, not just greyed out, but this is not stated as a rule. Because a wrong result is a health risk, the lack of clear rules and a measurable accuracy target makes the requirement impossible to test.",
-    "conflictSolution": "",
+    "conflictSolution": "Conflict: The Chef needs to mark an item as Sold Out \"instantly\" so students stop ordering it. The IT Infrastructure Team says the cafeteria basement has terrible Wi-Fi and the kitchen display must keep working offline for at least 10 minutes. While the kitchen is offline, a Sold Out change cannot reach students' phones, so students could still order the item, which is exactly the problem the Chef described with the vegan wrap.\n\nSolution: Accept that \"instant\" is only possible when online, and handle the offline gap explicitly. The kitchen display saves each Sold Out change locally with a timestamp and shows an \"Offline - students may not see this yet\" banner. When the connection returns, the change is sent first, before other synced data, and appears in the student app within 5 seconds. The server checks every order that arrives after sync, and if it contains an item that was marked Sold Out earlier, the order is flagged. The student is notified and can replace the item or cancel that item. To reduce the risk, the Chef can also set a \"Low stock\" status (for example, 3 portions left) that warns students while the item is still available. The Chef and IT review how many orders were flagged after the first month and adjust the rules.",
     "nfr1": "",
     "nfr2": "",
     "nfr3": ""
