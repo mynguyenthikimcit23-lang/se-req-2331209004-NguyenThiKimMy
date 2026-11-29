@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-29T05:52:09.616Z",
+  "savedAt": "2026-11-29T05:53:02.732Z",
   "groups": [
     {
       "id": "79aebba6-e62d-4f12-960b-11064496762a",
@@ -42,6 +42,16 @@
       "id": "64bc3a49-b335-4897-98bd-223e8a6c0d36",
       "title": "US003: Choose Safe Exchange Zone before chat",
       "description": "As a Student, I want to pick a Safe Exchange Zone before chatting with a buyer or seller, so that I meet in a safe place on campus.\n\nAcceptance Criteria:\n- [ ] The app suggests zones from the approved list (e.g., library lobby).\n- [ ] The chat box stays locked until a zone is selected.\n- [ ] The chosen zone is shown to both users in the chat.\n- [ ] A zone not on the approved list cannot be selected.",
+      "groupId": "1c80552d-9355-4e2e-8160-a587e29c3ba3",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "1071eb8d-e21c-4a77-a82e-344f6066cb26",
+      "title": "US004: Auction listing",
+      "description": "As a Student, I want to list an item as an auction instead of a fixed price, so that I can sell it for the best offer.\n\nAcceptance Criteria:\n- [ ] I can choose \"Fixed price\" or \"Auction\" when posting.\n- [ ] An auction requires a starting price and an end date.\n- [ ] A new bid must be higher than the current bid.\n- [ ] At the end, the highest bidder and seller are notified; the app takes no payment.",
       "groupId": "1c80552d-9355-4e2e-8160-a587e29c3ba3",
       "status": "todo",
       "type": "User Story",
