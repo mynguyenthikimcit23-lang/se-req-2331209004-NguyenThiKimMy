@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-29T05:58:30.332Z",
+  "savedAt": "2026-11-29T05:59:12.832Z",
   "groups": [
     {
       "id": "79aebba6-e62d-4f12-960b-11064496762a",
@@ -32,6 +32,16 @@
       "id": "e2176f81-f341-4fca-9eea-a6d0655462f3",
       "title": "US002: Allergen menu filter",
       "description": "As a Student with a food allergy, I want to filter the whole menu by allergen, so that I never see items I cannot eat.\n\nAcceptance Criteria:\n- [ ] I can select one or more allergens (e.g., \"No Peanuts\").\n- [ ] Items with a selected allergen are hidden, not greyed out.\n- [ ] Items with missing data show \"Allergen information unavailable\".\n- [ ] My filter is still applied the next time I open the app.",
+      "groupId": "1c80552d-9355-4e2e-8160-a587e29c3ba3",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "2d0413b7-b86a-4d2e-a049-62aad2e50c7a",
+      "title": "US003: Daily special notification",
+      "description": "As a Student, I want to receive a push notification about the daily special discount, so that I can save money on my lunch.\n\nAcceptance Criteria:\n- [ ] The notification is sent at the time set by Marketing (default 11:30 AM).\n- [ ] It shows the discount and how to claim it.\n- [ ] It is not sent if the daily special is Sold Out.\n- [ ] I can turn off promotional notifications in settings.",
       "groupId": "1c80552d-9355-4e2e-8160-a587e29c3ba3",
       "status": "todo",
       "type": "User Story",
