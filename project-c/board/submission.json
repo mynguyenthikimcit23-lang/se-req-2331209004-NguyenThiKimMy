@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-29T05:57:23.766Z",
+  "savedAt": "2026-11-29T05:58:30.332Z",
   "groups": [
     {
       "id": "79aebba6-e62d-4f12-960b-11064496762a",
@@ -22,6 +22,16 @@
       "id": "f7efdd9a-6c69-4282-8c92-4edf505aff16",
       "title": "US001: Order ahead with pickup time",
       "description": "As a Student, I want to order food on my phone and choose a pickup time, so that I do not wait in the cafeteria line.\n\nAcceptance Criteria:\n- [ ] I can browse the menu, add items to a cart, and place an order.\n- [ ] I must choose a pickup time before confirming.\n- [ ] I see an order number within 3 seconds of confirming.\n- [ ] I get a notification when my order is ready.",
+      "groupId": "1c80552d-9355-4e2e-8160-a587e29c3ba3",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "e2176f81-f341-4fca-9eea-a6d0655462f3",
+      "title": "US002: Allergen menu filter",
+      "description": "As a Student with a food allergy, I want to filter the whole menu by allergen, so that I never see items I cannot eat.\n\nAcceptance Criteria:\n- [ ] I can select one or more allergens (e.g., \"No Peanuts\").\n- [ ] Items with a selected allergen are hidden, not greyed out.\n- [ ] Items with missing data show \"Allergen information unavailable\".\n- [ ] My filter is still applied the next time I open the app.",
       "groupId": "1c80552d-9355-4e2e-8160-a587e29c3ba3",
       "status": "todo",
       "type": "User Story",
