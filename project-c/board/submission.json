@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-29T05:59:54.814Z",
+  "savedAt": "2026-11-29T06:00:35.548Z",
   "groups": [
     {
       "id": "79aebba6-e62d-4f12-960b-11064496762a",
@@ -52,6 +52,16 @@
       "id": "55eafa75-9895-4418-a3f9-999a022ed367",
       "title": "US004: Kitchen display with offline mode",
       "description": "As an Administrator/Staff (Kitchen Staff), I want to see new orders on a kitchen display even when the internet is down, so that I never lose an order.\n\nAcceptance Criteria:\n- [ ] A new order appears within 3 seconds of confirmation.\n- [ ] Each order shows number, items, and pickup time.\n- [ ] The display works for at least 10 minutes without internet.\n- [ ] After reconnecting, orders sync within 30 seconds, none lost.",
+      "groupId": "1c80552d-9355-4e2e-8160-a587e29c3ba3",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "37e44d6a-da1b-4741-8d8d-a5b645f95ee9",
+      "title": "US005: Mark item as Sold Out",
+      "description": "As an Administrator/Staff (Chef), I want to mark a menu item as Sold Out instantly, so that students stop ordering food we no longer have.\n\nAcceptance Criteria:\n- [ ] Only Chef and Kitchen Staff accounts can mark an item Sold Out.\n- [ ] The item shows \"Sold Out\" in the student app within 5 seconds.\n- [ ] A Sold Out item cannot be added to a cart.\n- [ ] I can mark the item available again with one tap.",
       "groupId": "1c80552d-9355-4e2e-8160-a587e29c3ba3",
       "status": "todo",
       "type": "User Story",
