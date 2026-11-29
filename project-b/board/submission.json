@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-29T05:49:40.817Z",
+  "savedAt": "2026-11-29T05:51:00.482Z",
   "groups": [
     {
       "id": "79aebba6-e62d-4f12-960b-11064496762a",
@@ -22,6 +22,16 @@
       "id": "f8b88e35-851f-450c-911f-2e674b5c0677",
       "title": "US001: Sign up with .edu email",
       "description": "As a Student, I want to create an account with my university .edu email, so that only verified campus members can use the marketplace.\n\nAcceptance Criteria:\n- [ ] Sign-up is accepted only for the university's .edu domain.\n- [ ] A confirmation link is emailed and expires after 24 hours.\n- [ ] An unverified account cannot post or chat.\n- [ ] A non-.edu email shows an error message.",
+      "groupId": "1c80552d-9355-4e2e-8160-a587e29c3ba3",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "c618833a-90f2-4f45-aadf-a798038ed1e8",
+      "title": "US002: Scan textbook barcode",
+      "description": "As a Student, I want to scan a textbook barcode with my phone camera, so that the ISBN and title are filled in without typing.\n\nAcceptance Criteria:\n- [ ] The scan button opens the phone camera.\n- [ ] A valid barcode fills ISBN and title within 5 seconds.\n- [ ] If the scan fails, I can enter the ISBN manually.\n- [ ] I can edit the filled fields before posting.",
       "groupId": "1c80552d-9355-4e2e-8160-a587e29c3ba3",
       "status": "todo",
       "type": "User Story",
