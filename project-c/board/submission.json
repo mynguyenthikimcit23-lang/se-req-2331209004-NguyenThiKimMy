@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-29T05:59:12.832Z",
+  "savedAt": "2026-11-29T05:59:54.814Z",
   "groups": [
     {
       "id": "79aebba6-e62d-4f12-960b-11064496762a",
@@ -42,6 +42,16 @@
       "id": "2d0413b7-b86a-4d2e-a049-62aad2e50c7a",
       "title": "US003: Daily special notification",
       "description": "As a Student, I want to receive a push notification about the daily special discount, so that I can save money on my lunch.\n\nAcceptance Criteria:\n- [ ] The notification is sent at the time set by Marketing (default 11:30 AM).\n- [ ] It shows the discount and how to claim it.\n- [ ] It is not sent if the daily special is Sold Out.\n- [ ] I can turn off promotional notifications in settings.",
+      "groupId": "1c80552d-9355-4e2e-8160-a587e29c3ba3",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "55eafa75-9895-4418-a3f9-999a022ed367",
+      "title": "US004: Kitchen display with offline mode",
+      "description": "As an Administrator/Staff (Kitchen Staff), I want to see new orders on a kitchen display even when the internet is down, so that I never lose an order.\n\nAcceptance Criteria:\n- [ ] A new order appears within 3 seconds of confirmation.\n- [ ] Each order shows number, items, and pickup time.\n- [ ] The display works for at least 10 minutes without internet.\n- [ ] After reconnecting, orders sync within 30 seconds, none lost.",
       "groupId": "1c80552d-9355-4e2e-8160-a587e29c3ba3",
       "status": "todo",
       "type": "User Story",
