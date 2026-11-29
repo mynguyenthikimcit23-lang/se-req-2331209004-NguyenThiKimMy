@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-29T05:53:02.732Z",
+  "savedAt": "2026-11-29T05:53:53.799Z",
   "groups": [
     {
       "id": "79aebba6-e62d-4f12-960b-11064496762a",
@@ -52,6 +52,16 @@
       "id": "1071eb8d-e21c-4a77-a82e-344f6066cb26",
       "title": "US004: Auction listing",
       "description": "As a Student, I want to list an item as an auction instead of a fixed price, so that I can sell it for the best offer.\n\nAcceptance Criteria:\n- [ ] I can choose \"Fixed price\" or \"Auction\" when posting.\n- [ ] An auction requires a starting price and an end date.\n- [ ] A new bid must be higher than the current bid.\n- [ ] At the end, the highest bidder and seller are notified; the app takes no payment.",
+      "groupId": "1c80552d-9355-4e2e-8160-a587e29c3ba3",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "732377b7-619f-483e-8c99-660dafa728b7",
+      "title": "US005: Manage Safe Exchange Zones",
+      "description": "As an Administrator/Staff (Campus Police), I want to manage the list of Safe Exchange Zones, so that students only meet at approved locations.\n\nAcceptance Criteria:\n- [ ] Only Administrator/Staff accounts can add, edit, or remove zones.\n- [ ] Each zone has a name, location, and opening hours.\n- [ ] A removed zone disappears from the student zone list within 1 minute.\n- [ ] Every change is logged with user and time.",
       "groupId": "1c80552d-9355-4e2e-8160-a587e29c3ba3",
       "status": "todo",
       "type": "User Story",
