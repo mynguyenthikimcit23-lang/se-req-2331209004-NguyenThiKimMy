@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-29T05:53:53.799Z",
+  "savedAt": "2026-11-29T05:54:57.249Z",
   "groups": [
     {
       "id": "79aebba6-e62d-4f12-960b-11064496762a",
@@ -65,6 +65,36 @@
       "groupId": "1c80552d-9355-4e2e-8160-a587e29c3ba3",
       "status": "todo",
       "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "138b261d-aed4-4beb-ba1c-dee893fac362",
+      "title": "NFR Epic 1: NFR 1 - Security & Access Control: Only users with a verified .edu ema",
+      "description": "NFR 1 - Security & Access Control: Only users with a verified .edu email can create an account, using a confirmation link that expires after 24 hours. Passwords are stored hashed, and all data is sent over HTTPS.",
+      "groupId": "1c80552d-9355-4e2e-8160-a587e29c3ba3",
+      "status": "todo",
+      "type": "Epic",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "2d267fb6-0350-4263-a5ad-859360852772",
+      "title": "NFR Epic 2: NFR 2 - Safety & Legal Compliance: The app never processes, holds, or ",
+      "description": "NFR 2 - Safety & Legal Compliance: The app never processes, holds, or stores payment information. 100% of chats about physical items require a Safe Exchange Zone to be selected first.",
+      "groupId": "1c80552d-9355-4e2e-8160-a587e29c3ba3",
+      "status": "todo",
+      "type": "Epic",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "45f66dcf-ffc9-40f9-be25-dcecb9baeb07",
+      "title": "NFR Epic 3: NFR 3 - Usability: A seller can create a textbook listing by barcode s",
+      "description": "NFR 3 - Usability: A seller can create a textbook listing by barcode scan in under 2 minutes, and the barcode scan fills in the ISBN and title in under 5 seconds. The interface works on mobile browsers.",
+      "groupId": "1c80552d-9355-4e2e-8160-a587e29c3ba3",
+      "status": "todo",
+      "type": "Epic",
       "priority": "Medium",
       "owner": ""
     }
