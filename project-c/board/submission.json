@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T07:09:03.086Z",
+  "savedAt": "2026-11-29T05:57:23.766Z",
   "groups": [
     {
       "id": "79aebba6-e62d-4f12-960b-11064496762a",
@@ -17,7 +17,18 @@
       "color": "#d97706"
     }
   ],
-  "tickets": [],
+  "tickets": [
+    {
+      "id": "f7efdd9a-6c69-4282-8c92-4edf505aff16",
+      "title": "US001: Order ahead with pickup time",
+      "description": "As a Student, I want to order food on my phone and choose a pickup time, so that I do not wait in the cafeteria line.\n\nAcceptance Criteria:\n- [ ] I can browse the menu, add items to a cart, and place an order.\n- [ ] I must choose a pickup time before confirming.\n- [ ] I see an order number within 3 seconds of confirming.\n- [ ] I get a notification when my order is ready.",
+      "groupId": "1c80552d-9355-4e2e-8160-a587e29c3ba3",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": ""
+    }
+  ],
   "analysis": {
     "ambiguity1": "The Cafeteria Manager's statement \"We need to reduce the queue\" is too vague to build. It has no correctly goal: the context says lines are about 20 minutes long, but there is no target (for example, under 5 minutes). It does not say which queue is meant (waiting to order, waiting for food, or waiting at pickup). The note also says students will \"order food on their phone while they are walking from class\", but it does not explain how to they collect the order: a pickup time slot, or a ready notification. Without  a pickup process, developers cannot design the feature or test whether it works.",
     "ambiguity2": "The Student with Nut Allergy's request \"I need to filter the entire menu\" is too vague to build. It does not say whether the filter covers only peanuts or all common allergens (tree nuts, milk, eggs, gluten, and so on). It does not say where the allergen data comes from or who keeps it up to date. It also does not define how to treat items that may contain traces or share equipment with allergens, or items with no allergen data. \"I do not even want to see\" the cookie means the item should be hidden, not just greyed out, but this is not stated as a rule. Because a wrong result is a health risk, the lack of clear rules and a measurable accuracy target makes the requirement impossible to test.",
